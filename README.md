@@ -3,6 +3,8 @@ This is entirely written by LLMs, there may be issues with the code, docs, or da
 
 # Personal Rubik's cube predictor
 
+Licensed under the [MIT License](LICENSE).
+
 The local pipeline records or imports a solve, proposes timed turns, checks your corrections against the scramble, summarizes CFOP habits and trains PyTorch models. See the [project plan](docs/PLAN.md), [camera setup](docs/VISION.md), [CFOP report](docs/CFOP.md) and [network design](docs/NEURAL.md).
 
 ## Project layout
